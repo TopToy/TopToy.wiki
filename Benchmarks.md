@@ -51,7 +51,7 @@ The server simulates clients by filling each block to its full capacity.
 * `${6}` - Block size (in Transactions/Block).
 * `${7}` - The benchmark test. Each workers configuration will be run for `${7}` seconds.
 * `${8}` - A bound on the delay time of a node. A Byzantine node may behave asynchronously at any point, including during the recovery procedure.
-## test_correct_with_clients
+## test_clients_performance
 ### Description
 The benchmark tests the system when _n_ clients are sending up to 100 write requests each.
 It summarizes the delays from the clients' point of view as well as the nodes statistics.
